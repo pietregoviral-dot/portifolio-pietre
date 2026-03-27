@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Pietre Faon Almeida Ribeiro — Analista de Programação Jr com mais de 3 anos de experiência em suporte técnico, automações Python e manutenção de sistemas." />
+  <title>Pietre Faon — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">PF<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#personal" class="nav-link">Pessoal</a></li>
+        <li><a href="#about" class="nav-link">Profissional</a></li>
+        <li><a href="#projects" class="nav-link">Trajetória</a></li>
+        <li><a href="#scripts" class="nav-link">Scripts</a></li>
+        <li><a href="#contact" class="nav-link">Contato</a></li>
+      </ul>
+      <div class="lang-toggle">
+        <a href="index.html" class="lang-btn active">PT</a>
+        <a href="en.html" class="lang-btn">EN</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-badge"><span class="hero-badge-prefix">SYS://</span> DEV_JR.EXE — DISPONÍVEL ✦</span>
+      <h1 class="hero-title" data-text="Pietre Faon">
+        <span class="hero-title-pre">OLÁ, SOU</span>
+        <span class="gradient-text">Pietre Faon</span>
+      </h1>
+      <p class="hero-subtitle"><span class="hero-subtitle-bar">|</span> ANALISTA DE PROGRAMAÇÃO JR &amp; AUTOMAÇÕES PYTHON <span class="hero-subtitle-bar">|</span></p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="heroCtaProjects">VER TRAJETÓRIA</a>
+        <a href="#contact" class="btn btn-outline" id="heroCtaContact">ENTRAR EM CONTATO</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Anos de Exp.</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Cursos</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" id="ageStatNum">23</span><span class="stat-label">Anos</span></div>
+      </div>
+    </div>
+  </section>
+  <div class="hazard-stripe"></div>
+
+  <!-- ===== PERSONAL ===== -->
+  <section class="personal-section" id="personal">
+    <div class="container">
+      <div class="personal-header reveal">
+        <span class="section-tag">// quem sou eu</span>
+        <h2 class="section-title">Além do <span class="gradient-text">código</span></h2>
+      </div>
+      <div class="personal-grid">
+        <!-- Intro card -->
+        <div class="personal-intro reveal">
+          <p class="personal-lead">Olá! Sou o <strong>Pietre</strong>, tenho <span class="kw" id="ageText">23 anos</span> e sou um desenvolvedor apaixonado por criar <span class="kw">soluções práticas</span>.</p>
+          <p>Minha base profissional vem do <span class="kw">suporte técnico</span> e da <span class="kw">logística</span>, o que me deu uma visão muito realista sobre como <span class="kw">resolver problemas de forma ágil</span>. Hoje, minha dedicação total é ao <span class="kw">desenvolvimento de software</span>.</p>
+          <p>Sou um cara tranquilo, <span class="kw">observador</span> e, acima de tudo, um <span class="kw">ótimo ouvinte</span> — qualidades que me ajudam muito a entender requisitos e <span class="kw">colaborar em equipe</span>. Sou fascinado pela <span class="kw">cultura asiática</span> e tenho uma meta de vida muito clara: aperfeiçoar meu inglês para <strong>morar no exterior futuramente</strong> e apoiar minha família.</p>
+          <p class="personal-closing">Toda a minha evolução em <span class="kw">tecnologia</span> e nos estudos de <span class="kw">inglês</span> é o caminho que escolhi para transformar esse objetivo em realidade. <em>Vamos construir algo juntos?</em></p>
+        </div>
+        <!-- Focus cards -->
+        <div class="personal-cards">
+          <div class="focus-card reveal">
+            <div class="focus-icon">💻</div>
+            <div>
+              <h4 class="focus-title">Python &amp; Automação</h4>
+              <p class="focus-desc">Desenvolvo ferramentas para otimizar rotinas, como scripts que automatizam o download e edição de vídeos.</p>
+            </div>
+          </div>
+          <div class="focus-card reveal">
+            <div class="focus-icon">🔐</div>
+            <div>
+              <h4 class="focus-title">Cibersegurança &amp; Web Security</h4>
+              <p class="focus-desc">Estudo continuamente vulnerabilidades e boas práticas de código seguro.</p>
+            </div>
+          </div>
+          <div class="focus-card reveal">
+            <div class="focus-icon">🌍</div>
+            <div>
+              <h4 class="focus-title">Meta: Carreira Internacional</h4>
+              <p class="focus-desc">Evolução constante em tecnologia e desenvolvimento do meu inglês com o objetivo a longo prazo de atuar e morar no exterior.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="section-tag">// perfil profissional</span>
+          <h2 class="section-title">Da manutenção ao código — <span class="gradient-text">construindo soluções</span></h2>
+          <p>Profissional de tecnologia com mais de 3 anos de experiência em suporte técnico e manutenção de sistemas, buscando atuar na área de programação. Possuo forte capacidade analítica, facilidade com informática avançada e inglês intermediário.</p>
+          <p>Aliando essa bagagem técnica aos meus conhecimentos práticos em <strong>Python</strong> para automações e ferramentas, busco uma oportunidade como <strong>Analista de Programação Jr</strong> para construir código eficiente, resolver problemas lógicos e agregar valor à equipe de desenvolvimento.</p>
+          <div class="tech-stack">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Automações</span>
+            <span class="tech-tag">Web Design</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">phpMyAdmin</span>
+            <span class="tech-tag">Linguagem C</span>
+            <span class="tech-tag">Linux</span>
+            <span class="tech-tag">Server Linux & Windows</span>
+            <span class="tech-tag">Monitoramento</span>
+            <span class="tech-tag">Inglês Intermediário</span>
+            <span class="tech-tag">Pacote Office</span>
+            <span class="tech-tag">Suporte Técnico</span>
+            <span class="tech-tag">Lógica de Programação</span>
+            <span class="tech-tag">CNH A/B</span>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-inner">
+            <div class="avatar-ring">
+              <img src="foto.jpg" alt="Pietre Faon" class="avatar-photo" />
+            </div>
+            <div class="about-info">
+              <div class="info-item">
+                <span class="info-label">Localização</span>
+                <span class="info-value">Hortolândia, SP 🇧🇷</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Objetivo</span>
+                <span class="info-value">Analista de Prog. Jr</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Formação</span>
+                <span class="info-value">Redes — IFSP Hortolândia</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">CNH</span>
+                <span class="info-value">Categorias A / B</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Status</span>
+                <span class="info-value status-available">● Disponível</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCES & EDUCATION ===== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// experiências &amp; formação</span>
+        <h2 class="section-title">Minha <span class="gradient-text">trajetória</span></h2>
+        <p class="section-desc">Experiências profissionais, cursos e formação acadêmica que moldaram meu perfil.</p>
+      </div>
+
+      <!-- FILTERS -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all" id="filterAll">Todos</button>
+        <button class="filter-btn" data-filter="exp" id="filterExp">Experiência</button>
+        <button class="filter-btn" data-filter="curso" id="filterCurso">Cursos</button>
+        <button class="filter-btn" data-filter="edu" id="filterEdu">Formação</button>
+      </div>
+
+      <!-- CARDS -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Vorbex -->
+        <article class="project-card reveal" data-category="exp" id="cardVorbex">
+          <div class="card-badge">Emprego</div>
+          <div class="card-top">
+            <div class="card-icon">🖥️</div>
+            <div class="card-links">
+              <span class="date-chip">05/2020 — 10/2023</span>
+            </div>
+          </div>
+          <h3 class="card-title">Vorbex Informática</h3>
+          <p class="card-desc">Atuação como Técnico em Informática Geral, realizando manutenção preventiva e corretiva de equipamentos eletrônicos, diagnóstico de hardware e software, e suporte técnico ao cliente.</p>
+          <div class="card-techs">
+            <span>Suporte Técnico</span><span>Hardware</span><span>Software</span><span>Atendimento</span>
+          </div>
+        </article>
+
+        <!-- Mercado Livre -->
+        <article class="project-card reveal" data-category="exp" id="cardMercadoLivre">
+          <div class="card-badge">Emprego</div>
+          <div class="card-top">
+            <div class="card-icon">📦</div>
+            <div class="card-links">
+              <span class="date-chip">11/2023 — 07/2024</span>
+            </div>
+          </div>
+          <h3 class="card-title">Mercado Livre Envios</h3>
+          <p class="card-desc">Atuação como Operador Logístico I no setor de envios do Mercado Livre, com foco em organização de fluxo de pacotes, triagem, conferência e cumprimento de metas operacionais.</p>
+          <div class="card-techs">
+            <span>Logística</span><span>Operações</span><span>Gestão de Estoque</span><span>Metas</span>
+          </div>
+        </article>
+
+        <!-- Informática IFSP -->
+        <article class="project-card reveal" data-category="curso" id="cardInformatica">
+          <div class="card-badge">Curso</div>
+          <div class="card-top">
+            <div class="card-icon">🔧</div>
+            <div class="card-links">
+              <span class="date-chip">1 ano e 6 meses</span>
+            </div>
+          </div>
+          <h3 class="card-title">Informática Avançada</h3>
+          <p class="card-desc">Curso profissionalizante de Informática Avançada com foco em reparos e manutenção de equipamentos eletrônicos, pelo Instituto Federal de São Paulo (IFSP).</p>
+          <div class="card-techs">
+            <span>IFSP</span><span>Hardware</span><span>Reparos</span><span>Eletrônica</span>
+          </div>
+        </article>
+
+        <!-- Office IFSP -->
+        <article class="project-card reveal" data-category="curso" id="cardOffice">
+          <div class="card-badge">Curso</div>
+          <div class="card-top">
+            <div class="card-icon">📊</div>
+            <div class="card-links">
+              <span class="date-chip">1 ano e 6 meses</span>
+            </div>
+          </div>
+          <h3 class="card-title">Pacote Office Avançado</h3>
+          <p class="card-desc">Curso profissionalizante de Pacote Office Avançado (Word, Excel, PowerPoint, Outlook) com ênfase em planilhas, relatórios e ferramentas de produtividade. IFSP.</p>
+          <div class="card-techs">
+            <span>IFSP</span><span>Excel</span><span>Word</span><span>PowerPoint</span>
+          </div>
+        </article>
+
+        <!-- Inglês -->
+        <article class="project-card reveal" data-category="curso" id="cardIngles">
+          <div class="card-badge">Curso</div>
+          <div class="card-top">
+            <div class="card-icon">🌎</div>
+            <div class="card-links">
+              <span class="date-chip">3 anos</span>
+            </div>
+          </div>
+          <h3 class="card-title">Inglês Intermediário</h3>
+          <p class="card-desc">Formação em língua inglesa no nível intermediário pela Wizard Idiomas, com desenvolvimento de habilidades de leitura, escrita, escuta e conversação.</p>
+          <div class="card-techs">
+            <span>Wizard Idiomas</span><span>Inglês</span><span>Comunicação</span>
+          </div>
+        </article>
+
+        <!-- Redes de Computadores -->
+        <article class="project-card reveal" data-category="edu" id="cardRedes">
+          <div class="card-badge">Formação</div>
+          <div class="card-top">
+            <div class="card-icon">🌐</div>
+            <div class="card-links">
+              <span class="date-chip">Concluído · 2021</span>
+            </div>
+          </div>
+          <h3 class="card-title">Redes de Computadores</h3>
+          <p class="card-desc">Curso técnico em Redes de Computadores concluído pelo Instituto Federal de São Paulo (IFSP), campus Hortolândia, com formação em infraestrutura, protocolos e configuração de redes.</p>
+          <div class="card-techs">
+            <span>IFSP</span><span>Hortolândia</span><span>Redes</span><span>Infraestrutura</span>
+          </div>
+        </article>
+
+        <!-- Python Fundamental 1 -->
+        <article class="project-card reveal" data-category="curso" id="cardPython1">
+          <div class="card-badge">Certificado</div>
+          <div class="card-top">
+            <div class="card-icon">🐍</div>
+            <div class="card-links">
+              <span class="date-chip">Fev/2026 · 20h</span>
+            </div>
+          </div>
+          <h3 class="card-title">Python Fundamental 1</h3>
+          <p class="card-desc">Conclusão com aproveitamento de <strong>85%</strong>. Emitido pelo Instituto Federal de Santa Catarina (IFSC) via Plataforma Aprenda Mais.</p>
+          <div class="card-techs">
+            <span>IFSC</span><span>Python</span><span>Aprenda Mais</span><span>85% aproveit.</span>
+          </div>
+        </article>
+
+        <!-- Python Fundamental 2 -->
+        <article class="project-card reveal" data-category="curso" id="cardPython2">
+          <div class="card-badge">Certificado</div>
+          <div class="card-top">
+            <div class="card-icon">🐍</div>
+            <div class="card-links">
+              <span class="date-chip">Fev/2026 · 20h</span>
+            </div>
+          </div>
+          <h3 class="card-title">Python Fundamental 2</h3>
+          <p class="card-desc">Conclusão com aproveitamento de <strong>95%</strong>. Emitido pelo Instituto Federal de Santa Catarina (IFSC) via Plataforma Aprenda Mais.</p>
+          <div class="card-techs">
+            <span>IFSC</span><span>Python</span><span>Aprenda Mais</span><span>95% aproveit.</span>
+          </div>
+        </article>
+
+        <!-- Manutenção de Computadores IFRS -->
+        <article class="project-card reveal" data-category="curso" id="cardManutencao">
+          <div class="card-badge">Certificado</div>
+          <div class="card-top">
+            <div class="card-icon">🛠️</div>
+            <div class="card-links">
+              <span class="date-chip">Fev/2026 · 20h</span>
+            </div>
+          </div>
+          <h3 class="card-title">Manutenção de Computadores</h3>
+          <p class="card-desc">Simuladores, sistemas operacionais e montagem. Aproveitamento de <strong>70%</strong>. Emitido pelo Instituto Federal do Rio Grande do Sul (IFRS) via Plataforma Aprenda Mais.</p>
+          <div class="card-techs">
+            <span>IFRS</span><span>Hardware</span><span>S.O.</span><span>70% aproveit.</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCRIPTS & AUTOMATIONS ===== -->
+  <section class="scripts-section" id="scripts">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// projetos pessoais</span>
+        <h2 class="section-title">Scripts &amp; <span class="gradient-text">Automações</span></h2>
+        <p class="section-desc">Ferramentas que criei para resolver problemas reais do dia a dia, usando Python como linguagem principal.</p>
+      </div>
+
+      <div class="scripts-grid">
+
+        <!-- Cortes Virais -->
+        <article class="script-card reveal" id="scriptCortesVirais">
+          <div class="script-card-header">
+            <div class="script-icon">🎬</div>
+            <div class="script-badges">
+              <span class="script-badge script-badge--python">Python</span>
+              <span class="script-badge script-badge--node">Node.js</span>
+            </div>
+          </div>
+          <h3 class="script-title">Cortes Virais</h3>
+          <p class="script-desc">Ferramenta que baixa vídeos do YouTube, detecta os momentos mais relevantes e os recorta automaticamente no formato vertical (9:16) otimizado para <strong>Reels e TikTok</strong>. Conta também com uma <strong>versão mobile para iPhone</strong>, desenvolvida em Node.js, permitindo rodar o fluxo completo diretamente pelo celular.</p>
+          <div class="script-tags">
+            <span>yt-dlp</span><span>FFmpeg</span><span>MoviePy</span><span>Node.js</span><span>iOS</span>
+          </div>
+        </article>
+
+        <!-- Previsão de Ações -->
+        <article class="script-card reveal" id="scriptBolsa">
+          <div class="script-card-header">
+            <div class="script-icon">📈</div>
+            <span class="script-badge script-badge--python">Python</span>
+          </div>
+          <h3 class="script-title">Previsor de Ações da Bolsa</h3>
+          <p class="script-desc">Script que coleta dados em tempo real da bolsa de valores, faz o cruzamento com <strong>notícias locais e macroeconômicas</strong> via web scraping e aplica análise de sentimento para prever a tendência de ações específicas. Ao final, emite uma <strong>sugestão de compra ou venda</strong> com base na correlação entre os dados.</p>
+          <div class="script-tags">
+            <span>yfinance</span><span>BeautifulSoup</span><span>pandas</span><span>NLTK</span><span>requests</span>
+          </div>
+        </article>
+
+        <!-- Backup DFS Balmak -->
+        <article class="script-card reveal" id="scriptBackupDFS">
+          <div class="script-card-header">
+            <div class="script-icon">🔒</div>
+            <span class="script-badge script-badge--python">Python</span>
+          </div>
+          <h3 class="script-title">Backup Automático DFS Balmak</h3>
+          <p class="script-desc">Automação que interaje com a <strong>interface gráfica do software DFS</strong> (sistema das balanças Balmak) para gerar um backup do banco de dados sem intervenção humana. Após a geração, um segundo módulo baseado em <strong>Robocopy</strong> copia o arquivo de backup para o servidor de aplicação, garantindo redundância e segurança dos dados.</p>
+          <div class="script-tags">
+            <span>pyautogui</span><span>pygetwindow</span><span>Robocopy</span><span>subprocess</span><span>schedule</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner reveal">
+        <span class="section-tag">// contato</span>
+        <h2 class="section-title">Vamos <span class="gradient-text">trabalhar juntos?</span></h2>
+        <p class="contact-sub">Estou aberto a novas oportunidades na área administrativa. Entre em contato!</p>
+        <a href="mailto:contato.pietrefaon@gmail.com" class="btn btn-primary btn-large" id="contactEmail">
+          contato.pietrefaon@gmail.com ✉️
+        </a>
+        <div class="social-links">
+          <a href="https://wa.me/5519986078326" target="_blank" rel="noopener" class="social-link" id="socialWhatsapp" aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            (19) 98607-8326
+          </a>
+          <a href="https://www.linkedin.com/in/pietre-faon" target="_blank" rel="noopener" class="social-link" id="socialLinkedin" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>Feito com <span class="heart">♥</span> por <strong>Pietre Faon Almeida Ribeiro</strong> · <span id="year"></span></p>
+      <p class="footer-sub">Hortolândia, SP · contato.pietrefaon@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
